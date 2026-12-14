@@ -1,0 +1,16 @@
+.git
+.github
+.idea
+.vscode
+.gradle
+build
+target
+out
+*.iml
+*.log
+.env
+env/.env.*
+!env/.env.example
+!env/.env.development.example
+!env/.env.staging.example
+!env/.env.production.example

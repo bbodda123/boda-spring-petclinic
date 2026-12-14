@@ -50,3 +50,8 @@ _site/
 ### JMeter ###
 jmeter.log
 *.jtl
+
+# Environment-specific values may contain secrets. Keep only example templates tracked.
+/env/.env.development
+/env/.env.staging
+/env/.env.production
